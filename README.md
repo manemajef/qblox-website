@@ -2,26 +2,14 @@
 
 ## Info
 
-- [Current Link](https://qblox-website.vercel.app)
+- [Current Link](https://qblox.co.il)
 - Tech: `NextJS`, `ShadCN`, `TailwindCss`
+- Structure and rules: [AGENTS.md](AGENTS.md)
 
 ### TODOS
 
-- [x] Fix Models text
-- [x] Fix Links
-- [x] Fix Navbar
-- [ ] Make video embed at right length
-- [ ] unfiy layout:
-  - [x] Make `<Hading>` component
-  - [ ] Make `<Section>` component
-- [ ] Make transitions work
-- [x] Animate
-- [x] Fix mute button
-- [x] Contact us page + contact api
-- [ ] Make additonal Pages:
-  - [ ] About us
-  - [ ] How Qblox is Made
-  - [x] Tutorials
+- [ ] Additional pages: About us, How Qblox is made
+- [ ] More guides
 
 ## Where colorfull Cubes meets 3-Dimentional Art
 

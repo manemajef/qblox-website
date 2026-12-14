@@ -63,7 +63,7 @@ function ResultDialog({
     <AlertDialog open={open} onOpenChange={onOpenChange}>
       <AlertDialogContent>
         <AlertDialogHeader>
-          <AlertDialogTitle className={result.failed ? "text-red-800" : ""}>
+          <AlertDialogTitle className={result.failed ? "text-destructive" : ""}>
             {result.title}
           </AlertDialogTitle>
           <AlertDialogDescription>{result.message}</AlertDialogDescription>

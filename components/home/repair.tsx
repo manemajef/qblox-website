@@ -20,7 +20,7 @@ const CubeParts = () => (
 
 export function Repair() {
   return (
-    <Section title={repair.title} width="wide" className="overflow-hidden pb-40">
+    <Section title={repair.title} width="wide" className="overflow-hidden">
       <div className="bg-card rounded-3xl border shadow-xl shadow-black/5 p-8 lg:p-12">
         <div className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* On phones the picture sits between the two texts. */}
