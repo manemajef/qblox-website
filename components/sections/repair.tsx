@@ -1,9 +1,9 @@
 import repair from "@/content/sections/repair.json";
 import { Button } from "../ui/button";
 import { ShieldCheck, CheckCircle2, ArrowRight } from "lucide-react";
-import { YOUTUBE_REPAIR_SHORT } from "@/lib/constants";
 import { H2, H3, H4, Muted } from "../prose";
 import Image from "next/image";
+import Link from "next/link";
 
 const Img = () => (
   <div className="relative aspect-square w-full max-w-xs sm:max-w-sm rounded-2xl overflow-hidden ">
@@ -53,14 +53,10 @@ export default function Repair() {
                 </Muted>
 
                 <Button size="lg" className="group" asChild>
-                  <a
-                    href={YOUTUBE_REPAIR_SHORT}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
+                  <Link href="/guides/rebuild">
                     See The Guide
                     <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
-                  </a>
+                  </Link>
                 </Button>
               </div>
             </div>
@@ -84,14 +80,10 @@ export default function Repair() {
             <br />
 
             <Button size="lg" className="group" asChild>
-              <a
-                href={YOUTUBE_REPAIR_SHORT}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <Link href="/guides/rebuild">
                 See the guide
                 <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </a>
+              </Link>
             </Button>
           </div>
 

@@ -62,7 +62,7 @@ export function FormDialog({
           <AlertDialogTitle>
             {fail ? (
               <span className="text-red-800">
-                {caption || "somthing went wrong"}
+                {caption || "Something went wrong"}
               </span>
             ) : (
               <span className="text-lg">{caption || "Done"}</span>
@@ -94,6 +94,7 @@ export function Form({ varient }: { varient?: "small" | "lg" }) {
   const [subject, setSubject] = useState<SubjectType>("general");
   const [email, setEmail] = useState("");
   const [content, setContent] = useState("");
+  const [website, setWebsite] = useState("");
   const [dialogOpen, setDialogOpen] = useState(false);
   const [dialogFail, setDialogFail] = useState(false);
   const [dialogMessage, setDialogMessage] = useState("");
@@ -102,7 +103,7 @@ export function Form({ varient }: { varient?: "small" | "lg" }) {
   const openDialog = (message: string, fail = false, caption = "") => {
     setDialogFail(fail);
     setDialogMessage(message);
-    caption && setDialogCaption(caption);
+    setDialogCaption(caption);
     setDialogOpen(true);
   };
 
@@ -116,7 +117,7 @@ export function Form({ varient }: { varient?: "small" | "lg" }) {
       return;
     }
     try {
-      const res = await postEmail(email, subject, content);
+      const res = await postEmail(email, subject, content, website);
       if (res instanceof Error) {
         throw res;
       }
@@ -140,6 +141,17 @@ export function Form({ varient }: { varient?: "small" | "lg" }) {
       >
         <CardContent>
           <FieldSet className="">
+            {/* Honeypot for bots; people never see or reach it. */}
+            <div className="hidden" aria-hidden="true">
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                value={website}
+                onChange={(e) => setWebsite(e.target.value)}
+              />
+            </div>
             <FieldGroup
               className={cn(
                 varient === "lg"
@@ -184,9 +196,9 @@ export function Form({ varient }: { varient?: "small" | "lg" }) {
               /> */}
               <div>
                 <Field>
-                  <FieldLabel>Write Youre message here</FieldLabel>
+                  <FieldLabel>Message</FieldLabel>
                   <Textarea
-                    placeholder="write youre content here.."
+                    placeholder="Write your message here"
                     value={content}
                     onChange={(e) => setContent(e.target.value)}
                   />

@@ -47,10 +47,11 @@ export default function Intro() {
 
         <div className="relative w-full aspect-square max-w-lg mx-auto">
           <Image
-            src="/product/large-pac-set.jpg"
+            src="/product/colorwheel.jpg"
             fill
+            sizes="(min-width: 512px) 512px, 100vw"
             className="object-cover object-center rounded-4xl"
-            alt="Qblox construction set package"
+            alt="A color wheel built from Qblox cubes"
           />
         </div>
       </div>

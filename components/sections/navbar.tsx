@@ -16,10 +16,10 @@ import { AMAZON_PRODUCT_URL } from "@/lib/constants";
 import { useNavbar } from "../providers/navbar-provider";
 
 const links = [
-  { label: "Getting Started", href: "/v2" },
-  { label: "Start Building", href: "/guides/colorwheel" },
-  { label: "Q&A", href: "#faq" },
-  { label: "Pricing", href: "#pricing" },
+  { label: "Getting Started", href: "/#guide" },
+  { label: "Guides", href: "/guides" },
+  { label: "Q&A", href: "/#faq" },
+  { label: "Pricing", href: "/#pricing" },
 ];
 
 type LinkType = {

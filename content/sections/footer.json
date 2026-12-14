@@ -4,16 +4,16 @@
   "description": "Join families discovering the joy of three-dimensional creation. From simple stacking to complex engineering, Qblox grows with every hand that builds.",
   "button": {
     "label": "Get Qblox on Amazon",
-    "url": "https://amazon.com"
+    "url": "https://www.amazon.com/dp/B0FLZ79GD4"
   },
   "links": [
     {
       "label": "Amazon Store",
-      "url": "https://amazon.com"
+      "url": "https://www.amazon.com/dp/B0FLZ79GD4"
     },
     {
       "label": "Rebuild Instructions",
-      "url": "https://amazon.com/rebuild"
+      "url": "/guides/rebuild"
     },
     {
       "label": "Contact Support",

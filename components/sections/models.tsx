@@ -1,5 +1,6 @@
 import models from "@/content/sections/models.json";
 import Image from "next/image";
+import Link from "next/link";
 import { H2, H3, H4, Muted } from "../prose";
 import { Button } from "../ui/button";
 import { ArrowRight } from "lucide-react";
@@ -57,10 +58,10 @@ export default function Models() {
         </div>
         <div className="flex justify-start">
           <Button size="lg" asChild className="group mt-6">
-            <a href="/guides/colorwheel" className="text-xl p-4">
+            <Link href="/guides/colorwheel" className="text-xl p-4">
               Go to Detailed Guide
               <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </a>
+            </Link>
           </Button>
         </div>
         <div className="bg-white border max-w-3xl mx-auto rounded-3xl shadow-xl shadow-black/5 mt-16 p-8 lg:p-12 hidden">
@@ -80,10 +81,10 @@ export default function Models() {
             </div>
 
             <Button size="lg" asChild className="group mt-6">
-              <a href="/guides/colorwheel">
+              <Link href="/guides/colorwheel">
                 Go to Detailed Guide
                 <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </a>
+              </Link>
             </Button>
           </div>
         </div>

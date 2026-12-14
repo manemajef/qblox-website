@@ -1,0 +1,20 @@
+{
+  "slug": "rebuild",
+  "title": "Rebuild a Cube",
+  "summary": "A cube came apart? Snap its three parts back together in seconds.",
+  "cover": "/detach.jpg",
+  "intro": [
+    "Every cube is made of three parts that detach under impact instead of cracking. Reconnect them and continue building."
+  ],
+  "video": {
+    "youtubeId": "hklgHF_0G5A",
+    "title": "How to reassemble the cube",
+    "aspectRatio": "1 / 1"
+  },
+  "videoLinks": [
+    {
+      "label": "See it done by hand",
+      "url": "https://www.youtube.com/shorts/O5sjpPgf4Yg"
+    }
+  ]
+}

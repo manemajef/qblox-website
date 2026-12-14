@@ -6,7 +6,8 @@ const isValidEmail = (email: string) => {
 export async function postEmail(
   from: string,
   subject: string,
-  content: string
+  content: string,
+  website = ""
 ) {
   if (!isValidEmail(from)) {
     return new Error("not a valid email");
@@ -17,10 +18,11 @@ export async function postEmail(
     headers: {
       "Content-Type": "application/json",
     },
-    body: JSON.stringify({ from, subject, content }),
+    body: JSON.stringify({ from, subject, content, website }),
   });
   if (!res.ok) {
-    throw new Error("Failed to send email");
+    const { error } = await res.json().catch(() => ({ error: null }));
+    throw new Error(error || "Failed to send email");
   }
   return res.json();
 }
