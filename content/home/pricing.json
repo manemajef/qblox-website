@@ -1,0 +1,20 @@
+{
+  "title": "Start Building",
+  "subtitle": "Choose Your set",
+  "sets": [
+    {
+      "id": "qblox-18",
+      "title": "QBLOX-18: Start Exploring",
+      "description": "18 cubes in 9 colors. Perfect for solo play, small groups, or discovering what Qblox can do. Build your first towers, explore balance, and see where curiosity leads.",
+      "img": "/images/product/set-18.jpg",
+      "button": "Get QBLOX-18"
+    },
+    {
+      "id": "qblox-27",
+      "title": "QBLOX-27: Uncover Full Potential",
+      "description": "27 cubes with 3 of each color. More pieces unlock taller structures, intricate patterns, and the complete range of what Qblox can create. Ideal for families and classrooms.",
+      "img": "/images/product/set-27.jpg",
+      "button": "Get QBLOX-27"
+    }
+  ]
+}

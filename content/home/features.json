@@ -1,0 +1,25 @@
+{
+  "title": "How Qblox Stands Out",
+  "features": [
+    {
+      "title": "Supports STEM-Oriented Thinking",
+      "description": "As children grow, Qblox introduces real 3D reasoning: how shapes connect, how balance works, and how design choices affect the structure. It gives them early exposure to the type of thinking used in engineering.",
+      "img": "/images/lifestyle/child-building.jpg"
+    },
+    {
+      "title": "Helps Young Kids Practice Hand Skills",
+      "description": "The large cubes are simple to grab and connect. They encourage young children to use both hands together, improving coordination, precision, and confidence while building.",
+      "img": "/images/lifestyle/grandmother-and-child.jpg"
+    },
+    {
+      "title": "Encourages Collaborative Play",
+      "description": "Qblox allows several people to work on the same model from different sides. It fits naturally into classrooms, therapy environments, and family settings where building becomes a shared activity.",
+      "img": "/images/lifestyle/family-building.jpg"
+    },
+    {
+      "title": "Three-Direction Connection System",
+      "description": "Each cube connects in three perpendicular directions, enabling stable 3D structures that can extend outward and upward. This capability distinguishes Qblox from standard blocks or magnetic tiles.",
+      "img": "/images/lifestyle/children-building.jpg"
+    }
+  ]
+}

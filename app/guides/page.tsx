@@ -1,22 +1,20 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { H1, H4, Muted } from "@/components/prose";
+import { CardGrid } from "@/components/layout/card-grid";
+import { PageShell } from "@/components/layout/page-shell";
+import { Heading, Text } from "@/components/typography";
 import { guides } from "@/lib/guides";
 
-export const metadata: Metadata = {
-  title: "Guides | Qblox",
-  description: "Videos and step-by-step instructions for building with Qblox.",
-};
+const description =
+  "Videos and step-by-step instructions for building with Qblox.";
+
+export const metadata: Metadata = { title: "Guides | Qblox", description };
 
 export default function GuidesPage() {
   return (
-    <main className="mt-12 p-4 pb-24 container mx-auto">
-      <H1 className="text-center mb-4 mt-8">Guides</H1>
-      <Muted className="text-center mb-12">
-        Videos and step-by-step instructions for building with Qblox.
-      </Muted>
-      <div className="grid sm:grid-cols-2 gap-8 max-w-4xl mx-auto">
+    <PageShell title="Guides" description={description}>
+      <CardGrid columns={2} from="sm" className="mt-12 max-w-4xl mx-auto">
         {guides.map((guide) => (
           <Link
             key={guide.slug}
@@ -33,12 +31,14 @@ export default function GuidesPage() {
               />
             </div>
             <div className="p-6">
-              <H4 className="mt-0">{guide.title}</H4>
-              <Muted>{guide.summary}</Muted>
+              <Heading as="h2" size="card" className="mb-3">
+                {guide.title}
+              </Heading>
+              <Text>{guide.summary}</Text>
             </div>
           </Link>
         ))}
-      </div>
-    </main>
+      </CardGrid>
+    </PageShell>
   );
 }

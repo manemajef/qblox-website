@@ -1,32 +1,23 @@
-import Hero from "@/components/sections/old/hero";
-import Models from "@/components/sections/models";
-import Intro from "@/components/sections/old/intro";
-import FAQ from "@/components/sections/faq";
-import Pricing from "@/components/sections/pricing";
-import Footer from "@/components/sections/footer";
-import Features from "@/components/sections/features";
+// The previous homepage, kept for reference. Next.js never serves folders that
+// start with an underscore.
+import { Faq } from "@/components/home/faq";
+import { Features } from "@/components/home/features";
+import { Models } from "@/components/home/models";
+import { Pricing } from "@/components/home/pricing";
+import { Footer } from "@/components/layout/footer";
+import Hero from "./hero";
+import Intro from "./intro";
 
-export default function Home() {
+export default function OldHomePage() {
   return (
     <>
       <Hero />
-      <div className="max-w-6xl mx-auto">
-        <Intro />
-
-        <div id="guide">
-          <Models />
-        </div>
-        <Features />
-        <div id="pricing">
-          <Pricing />
-        </div>
-        <div id="faq">
-          <FAQ />
-        </div>
-        <div id="footer">
-          <Footer />
-        </div>
-      </div>
+      <Intro />
+      <Models />
+      <Features />
+      <Pricing />
+      <Faq />
+      <Footer />
     </>
   );
 }

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { Form } from "@/components/blocks/form";
-import { H1 } from "@/components/prose";
+import { ContactForm } from "@/components/contact-form";
+import { PageShell } from "@/components/layout/page-shell";
 
 export const metadata: Metadata = {
   title: "Support | Qblox",
@@ -9,9 +9,8 @@ export const metadata: Metadata = {
 
 export default function SupportPage() {
   return (
-    <main className="mt-12 p-4 pb-24 container mx-auto">
-      <H1 className="text-center mt-8">Support</H1>
-      <Form />
-    </main>
+    <PageShell title="Support">
+      <ContactForm />
+    </PageShell>
   );
 }

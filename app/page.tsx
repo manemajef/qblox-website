@@ -1,35 +1,25 @@
-import Hero from "@/components/sections/hero";
-import Models from "@/components/sections/models";
-import Intro from "@/components/sections/intro";
-import FAQ from "@/components/sections/faq";
-import Pricing from "@/components/sections/pricing";
-import Footer from "@/components/sections/footer";
-import Features from "@/components/sections/features";
-import Repair from "@/components/sections/repair";
+import { Faq } from "@/components/home/faq";
+import { Features } from "@/components/home/features";
+import { Hero } from "@/components/home/hero";
+import { Intro } from "@/components/home/intro";
+import { Models } from "@/components/home/models";
+import { Pricing } from "@/components/home/pricing";
+import { Repair } from "@/components/home/repair";
+import { Footer } from "@/components/layout/footer";
 
-export default function Home() {
+export default function HomePage() {
   return (
     <>
-      <Hero />
-      <div className="max-w-6xl mx-auto">
-        <div id="intro">
-          <Intro />
-        </div>
-        <div id="guide">
-          <Models />
-          <Repair />
-        </div>
+      <main>
+        <Hero />
+        <Intro />
+        <Models />
+        <Repair />
         <Features />
-        <div id="pricing">
-          <Pricing />
-        </div>
-        <div id="faq">
-          <FAQ />
-        </div>
-        <div id="footer">
-          <Footer />
-        </div>
-      </div>
+        <Pricing />
+        <Faq />
+      </main>
+      <Footer />
     </>
   );
 }

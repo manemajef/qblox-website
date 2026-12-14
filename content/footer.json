@@ -1,0 +1,24 @@
+{
+  "title": "Start Building Today",
+  "description": "Join families discovering the joy of three-dimensional creation. From simple stacking to complex engineering, Qblox grows with every hand that builds.",
+  "button": {
+    "label": "Get Qblox on Amazon",
+    "url": "https://www.amazon.com/dp/B0FLZ79GD4"
+  },
+  "links": [
+    {
+      "label": "Amazon Store",
+      "url": "https://www.amazon.com/dp/B0FLZ79GD4"
+    },
+    {
+      "label": "Rebuild Instructions",
+      "url": "/guides/rebuild"
+    },
+    {
+      "label": "Contact Support",
+      "url": "mailto:support@qblox.co.il"
+    }
+  ],
+  "copyright": "© 2025 Qblox. All rights reserved.",
+  "tagline": "Building a better tomorrow, one cube at a time."
+}

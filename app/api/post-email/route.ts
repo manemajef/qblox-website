@@ -1,4 +1,5 @@
 import { Resend } from "resend";
+import type { ContactMessage } from "@/lib/contact";
 
 if (!process.env.RESEND_API_KEY) {
   throw new Error("Missing RESEND_API_KEY");
@@ -16,14 +17,6 @@ const MAX_CONTENT_LENGTH = 5000;
 
 const RATE_LIMIT = 5;
 const RATE_WINDOW_MS = 10 * 60 * 1000;
-
-export interface PostEmailData {
-  from: string;
-  subject: string;
-  content: string;
-  /** Honeypot: hidden in the form, so only bots fill it in. */
-  website?: string;
-}
 
 // Best effort: every server instance keeps its own counts, so this slows down
 // a burst from one visitor but is not a hard limit.
@@ -62,7 +55,7 @@ const escapeHtml = (text: string) =>
     .replace(/"/g, "&quot;");
 
 export async function POST(req: Request) {
-  let body: Partial<PostEmailData> | null;
+  let body: Partial<ContactMessage> | null;
   try {
     body = await req.json();
   } catch {
